@@ -1,0 +1,40 @@
+<!-- wp:header {"layout":{"type":"flex","justifyContent":"space-between"}} -->
+<header class="wp-block-header">
+    <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","alignItems":"center"}} -->
+    <div class="wp-block-group">
+        <!-- wp:site-logo {"width":120,"className":"is-style-default"} /-->
+
+        <!-- wp:site-title {"level":0} /-->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:navigation {"layout":{"type":"flex","justifyContent":"right"},"overlayMenu":"mobile"} -->
+        <!-- wp:navigation-link {"label":"صفحه اصلی","url":"/","kind":"custom","isTopLevelLink":true} /-->
+        <!-- wp:navigation-link {"label":"فروشگاه","url":"/shop","kind":"custom","isTopLevelLink":true} /-->
+        <!-- wp:navigation-link {"label":"دسته‌بندی‌ها","url":"/product-category","kind":"custom","isTopLevelLink":true} /-->
+        <!-- wp:navigation-link {"label":"تماس با ما","url":"/contact","kind":"custom","isTopLevelLink":true} /-->
+    <!-- /wp:navigation -->
+
+    <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+    <div class="wp-block-group">
+        <!-- wp:woocommerce/mini-cart {"hasHiddenCountBubble":false} /-->
+        
+        <!-- wp:search {"label":"جستجو","showLabel":false,"buttonText":"جستجو","buttonUseIcon":true} /-->
+        
+        <!-- wp:buttons -->
+        <div class="wp-block-buttons">
+            <!-- wp:button {"className":"lw-theme-toggle-button"} -->
+            <div class="wp-block-button lw-theme-toggle-button">
+                <button class="wp-block-button__link lw-btn lw-btn-secondary" aria-label="تغییر تم">
+                    🌙
+                </button>
+            </div>
+            <!-- /wp:button -->
+        </div>
+        <!-- /wp:buttons -->
+        
+        <!-- wp:woocommerce/customer-account {"displayStyle":"icon_only"} /-->
+    </div>
+    <!-- /wp:group -->
+</header>
+<!-- /wp:header -->

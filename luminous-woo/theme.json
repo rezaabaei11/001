@@ -1,0 +1,263 @@
+{
+    "version": "0.4",
+    "title": "Luminous Woo",
+    "settings": {
+        "appearanceTools": true,
+        "useRootPaddingAwareAlignments": true,
+        "color": {
+            "palette": [
+                {
+                    "slug": "primary",
+                    "name": "Primary",
+                    "color": "var(--lw-color-primary)"
+                },
+                {
+                    "slug": "secondary",
+                    "name": "Secondary",
+                    "color": "var(--lw-color-secondary)"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Accent",
+                    "color": "var(--lw-color-accent)"
+                },
+                {
+                    "slug": "background",
+                    "name": "Background",
+                    "color": "var(--lw-color-background)"
+                },
+                {
+                    "slug": "surface",
+                    "name": "Surface",
+                    "color": "var(--lw-color-surface)"
+                },
+                {
+                    "slug": "text",
+                    "name": "Text",
+                    "color": "var(--lw-color-text)"
+                },
+                {
+                    "slug": "text-muted",
+                    "name": "Text Muted",
+                    "color": "var(--lw-color-text-muted)"
+                },
+                {
+                    "slug": "border",
+                    "name": "Border",
+                    "color": "var(--lw-color-border)"
+                }
+            ],
+            "duotone": [
+                {
+                    "colors": ["#3b82f6", "#1e293b"],
+                    "slug": "primary-dark",
+                    "name": "Primary to Dark"
+                }
+            ]
+        },
+        "typography": {
+            "fontSizes": [
+                {
+                    "slug": "xs",
+                    "size": "var(--lw-font-size-xs)",
+                    "name": "Extra Small"
+                },
+                {
+                    "slug": "sm",
+                    "size": "var(--lw-font-size-sm)",
+                    "name": "Small"
+                },
+                {
+                    "slug": "base",
+                    "size": "var(--lw-font-size-base)",
+                    "name": "Base"
+                },
+                {
+                    "slug": "lg",
+                    "size": "var(--lw-font-size-lg)",
+                    "name": "Large"
+                },
+                {
+                    "slug": "xl",
+                    "size": "var(--lw-font-size-xl)",
+                    "name": "Extra Large"
+                },
+                {
+                    "slug": "2xl",
+                    "size": "var(--lw-font-size-2xl)",
+                    "name": "2X Large"
+                },
+                {
+                    "slug": "3xl",
+                    "size": "var(--lw-font-size-3xl)",
+                    "name": "3X Large"
+                },
+                {
+                    "slug": "4xl",
+                    "size": "var(--lw-font-size-4xl)",
+                    "name": "4X Large"
+                }
+            ],
+            "fontFamilies": [
+                {
+                    "fontFamily": "'Vazirmatn', system-ui, -apple-system, sans-serif",
+                    "slug": "base",
+                    "name": "Base Font (Vazirmatn)"
+                },
+                {
+                    "fontFamily": "'Vazirmatn', system-ui, -apple-system, sans-serif",
+                    "slug": "heading",
+                    "name": "Heading Font (Vazirmatn)"
+                }
+            ]
+        },
+        "spacing": {
+            "spacingScale": {
+                "steps": 0
+            },
+            "spacingSizes": [
+                {
+                    "slug": "xs",
+                    "size": "var(--lw-spacing-xs)",
+                    "name": "Extra Small"
+                },
+                {
+                    "slug": "sm",
+                    "size": "var(--lw-spacing-sm)",
+                    "name": "Small"
+                },
+                {
+                    "slug": "md",
+                    "size": "var(--lw-spacing-md)",
+                    "name": "Medium"
+                },
+                {
+                    "slug": "lg",
+                    "size": "var(--lw-spacing-lg)",
+                    "name": "Large"
+                },
+                {
+                    "slug": "xl",
+                    "size": "var(--lw-spacing-xl)",
+                    "name": "Extra Large"
+                },
+                {
+                    "slug": "2xl",
+                    "size": "var(--lw-spacing-2xl)",
+                    "name": "2X Large"
+                }
+            ],
+            "units": ["px", "em", "rem", "%", "vw", "vh"]
+        },
+        "layout": {
+            "contentSize": "1280px",
+            "wideSize": "1440px"
+        },
+        "blocks": {
+            "core/button": {
+                "border": {
+                    "radius": "var(--lw-radius-md)"
+                }
+            },
+            "core/image": {
+                "border": {
+                    "radius": "var(--lw-radius-lg)"
+                }
+            }
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "var(--lw-color-background)",
+            "text": "var(--lw-color-text)"
+        },
+        "typography": {
+            "fontFamily": "var(--lw-font-family-base)",
+            "fontSize": "var(--lw-font-size-base)",
+            "lineHeight": "1.6"
+        },
+        "elements": {
+            "link": {
+                "color": {
+                    "text": "var(--lw-color-primary)"
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--lw-color-primary-hover)"
+                    }
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var(--lw-color-primary)",
+                    "text": "#ffffff"
+                },
+                "border": {
+                    "radius": "var(--lw-radius-md)"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "var(--lw-spacing-sm)",
+                        "right": "var(--lw-spacing-lg)",
+                        "bottom": "var(--lw-spacing-sm)",
+                        "left": "var(--lw-spacing-lg)"
+                    }
+                },
+                ":hover": {
+                    "color": {
+                        "background": "var(--lw-color-primary-hover)"
+                    }
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontFamily": "var(--lw-font-family-heading)",
+                    "fontWeight": "700",
+                    "lineHeight": "1.3"
+                }
+            }
+        },
+        "blocks": {
+            "core/site-title": {
+                "typography": {
+                    "fontSize": "var(--lw-font-size-2xl)",
+                    "fontWeight": "700"
+                }
+            },
+            "core/navigation": {
+                "typography": {
+                    "fontSize": "var(--lw-font-size-base)"
+                }
+            }
+        }
+    },
+    "templateParts": [
+        {
+            "area": "header",
+            "name": "header",
+            "title": "Header"
+        },
+        {
+            "area": "footer",
+            "name": "footer",
+            "title": "Footer"
+        },
+        {
+            "area": "uncategorized",
+            "name": "sidebar",
+            "title": "Sidebar"
+        }
+    ],
+    "customTemplates": [
+        {
+            "name": "blank",
+            "postTypes": ["page", "post"],
+            "title": "Blank"
+        },
+        {
+            "name": "product-page",
+            "postTypes": ["product"],
+            "title": "Product Page"
+        }
+    ]
+}
